@@ -1,0 +1,9 @@
+{
+  "command": "halt_trial",
+  "expected_generation": 1,
+  "payload": {
+    "trial": "TR-early",
+    "epoch": 2,
+    "case": "OPS-217"
+  }
+}
